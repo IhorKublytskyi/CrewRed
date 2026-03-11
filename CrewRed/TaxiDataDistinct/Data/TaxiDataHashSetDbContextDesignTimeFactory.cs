@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Design;
 
-namespace CrewRed.TaxiDataDistinct;
+namespace CrewRed.TaxiDataDistinct.Data;
 
 public class TaxiDataHashSetDbContextDesignTimeFactory: IDesignTimeDbContextFactory<TaxiDataHashSetDbContext>
 {

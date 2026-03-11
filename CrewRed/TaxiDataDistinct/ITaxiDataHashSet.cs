@@ -1,4 +1,6 @@
-﻿namespace CrewRed.TaxiDataDistinct;
+﻿using CrewRed.TaxiDataDistinct.Data.Entities;
+
+namespace CrewRed.TaxiDataDistinct;
 
 public interface ITaxiDataHashSet
 {

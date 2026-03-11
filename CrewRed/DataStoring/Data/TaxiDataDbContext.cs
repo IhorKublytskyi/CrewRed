@@ -1,6 +1,7 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using CrewRed.DataStoring.Data.Configurations;
+using Microsoft.EntityFrameworkCore;
 
-namespace CrewRed.DataStoring;
+namespace CrewRed.DataStoring.Data;
 
 public class TaxiDataDbContext : DbContext
 {

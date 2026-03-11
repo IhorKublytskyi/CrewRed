@@ -1,4 +1,6 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using CrewRed.TaxiDataDistinct.Data;
+using CrewRed.TaxiDataDistinct.Data.Entities;
+using Microsoft.EntityFrameworkCore;
 
 namespace CrewRed.TaxiDataDistinct;
 

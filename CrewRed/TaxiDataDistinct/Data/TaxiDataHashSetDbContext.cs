@@ -1,6 +1,8 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using CrewRed.TaxiDataDistinct.Data.Configurations;
+using CrewRed.TaxiDataDistinct.Data.Entities;
+using Microsoft.EntityFrameworkCore;
 
-namespace CrewRed.TaxiDataDistinct;
+namespace CrewRed.TaxiDataDistinct.Data;
 
 public class TaxiDataHashSetDbContext : DbContext
 {

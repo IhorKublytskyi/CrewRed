@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using CrewRed.DataStoring.Data;
+using Microsoft.EntityFrameworkCore;
 
 namespace CrewRed.DataStoring;
 

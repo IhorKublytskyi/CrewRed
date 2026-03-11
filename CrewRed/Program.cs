@@ -10,6 +10,7 @@ using CrewRed.TaxiDataParsers;
 using Microsoft.Extensions.Configuration;
 
 CoconaAppBuilder builder = CoconaApp.CreateBuilder();
+
 builder.Configuration
     .SetBasePath(AppContext.BaseDirectory)
     .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true);
@@ -47,6 +48,6 @@ app.AddCommand(async (
         .CountAsync(cancellationToken);
 
     Console.WriteLine($"Total count of unique records: {totalCount}");
-});
+}).WithFilter(new GlobalExceptionHandler());
 
 await app.RunAsync();

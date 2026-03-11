@@ -1,7 +1,8 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using CrewRed.TaxiDataDistinct.Data.Entities;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace CrewRed.TaxiDataDistinct;
+namespace CrewRed.TaxiDataDistinct.Data.Configurations;
 
 internal class TaxiDataEntityConfiguration : IEntityTypeConfiguration<TaxiDataEntity>
 {

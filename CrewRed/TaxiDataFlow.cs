@@ -3,6 +3,7 @@ using CrewRed.DataPreparing;
 using CrewRed.DataStoring;
 using CrewRed.DuplicationWriters;
 using CrewRed.TaxiDataDistinct;
+using CrewRed.TaxiDataDistinct.Data.Entities;
 using CrewRed.TaxiDataParsers;
 
 namespace CrewRed;

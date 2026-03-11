@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Design;
 
-namespace CrewRed.DataStoring;
+namespace CrewRed.DataStoring.Data;
 
 public class TaxiDataDbContextDesignTimeFactory : IDesignTimeDbContextFactory<TaxiDataDbContext>
 {

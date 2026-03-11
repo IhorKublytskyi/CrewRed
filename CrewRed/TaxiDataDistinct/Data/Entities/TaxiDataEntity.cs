@@ -1,4 +1,4 @@
-﻿namespace CrewRed.TaxiDataDistinct;
+﻿namespace CrewRed.TaxiDataDistinct.Data.Entities;
 
 public class TaxiDataEntity
 {

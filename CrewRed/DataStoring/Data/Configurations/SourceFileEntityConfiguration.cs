@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace CrewRed.DataStoring;
+namespace CrewRed.DataStoring.Data.Configurations;
 
 internal class SourceFileEntityConfiguration : IEntityTypeConfiguration<SourceFileEntity>
 {
